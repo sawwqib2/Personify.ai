@@ -1,49 +1,143 @@
-# Persona AI
+# <p align="center">Persona AI</p>
 
-Persona AI is an open-source browser-based conversational avatar. It uses Gemini for replies, Piper for speech synthesis, and Talking Avatar in the browser.
+<p align="center">
+  <img src="https://res.cloudinary.com/datfjlguq/image/upload/v1797577888/eaxysssuclnb8etwhb3o.png" width="150" alt="Persona AI Logo">
+</p>
 
-## Requirements
+<p align="center">
+  <strong>Your AI. Your Avatar. Your Conversation.</strong>
+</p>
 
-- Python 3.10 or newer
-- A Gemini API key from Google AI Studio
-- Internet access for Gemini and the browser-loaded avatar assets
+<p align="center">
+  An open-source, browser-based conversational AI avatar powered by Google Gemini, Piper TTS, and Talking Avatar.
+</p>
 
-## Run locally on Windows
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/AI-Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+</p>
 
-From the project folder, run:
+---
 
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python -m pip install -r requirements.txt
-New-Item -ItemType Directory -Force voice_models | Out-Null
-.\.venv\Scripts\python -m piper_tts.download_voices en_US-lessac-medium --download-dir voice_models
-Copy-Item .env.example .env
+## ✨ Features
+
+- 🤖 **AI Conversations** — Intelligent responses powered by Google Gemini.
+- 🗣️ **Text-to-Speech** — Natural speech synthesis using Piper.
+- 👤 **Talking Avatar** — An animated avatar rendered directly in your browser.
+- 🌐 **Browser-Based** — Access your AI avatar through a web interface.
+- 🎙️ **Custom Voices** — Support for different Piper voice models.
+
+## ⚙️ Requirements
+
+- Python 3.10 or newer (for local development).
+- A Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
+- Internet connection for Gemini and browser-loaded assets.
+
+## 🚀 Deploy to Vercel
+
+Get Persona AI online in just a few steps.
+
+### 1. Upload to GitHub
+
+Upload the complete project to a GitHub repository.
+
+**Important:** Never upload your `.env` file or expose your API key.
+
+### 2. Import into Vercel
+
+1. Visit [Vercel](https://vercel.com/).
+2. Click **Add New → Project**.
+3. Import your GitHub repository.
+4. Keep the Root Directory set to the repository root.
+
+### 3. Add Environment Variables
+
+Before deploying, add your Gemini API key.
+
+Go to **Project Settings → Environment Variables** and add:
+
+| Variable | Value |
+|---|---|
+| `GEMINI_API_KEY` | Your Gemini API key |
+
+Select the environments where you want the variable available.
+
+### 4. Deploy
+
+Click **Deploy** and wait for the build to finish.
+
+<p align="center">
+  <strong>🎉 You're good to go!</strong>
+  <br>
+  Open your deployment URL and start chatting with Persona AI.
+</p>
+
+## 💻 Run Locally
+
+Prefer running Persona AI on your own machine?
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sawwqib2/Personify.ai.git
+cd Personify.ai
 ```
 
-Open `.env`, replace `your-gemini-api-key` with your own key, then start the app:
+### 2. Install Dependencies
 
-```powershell
-.\.venv\Scripts\python main.py
+```bash
+pip install -r requirements.txt
 ```
 
-Visit [http://127.0.0.1:8000](http://127.0.0.1:8000). Chrome or Edge is recommended for microphone input; text chat is also available. The first spoken reply may take longer while Piper loads its voice model.
+### 3. Configure Environment Variables
 
-You can also enter a personal Gemini key in the app's Settings. That key is stored in the browser and sent to the backend with chat requests. Choose **Use app key** to clear it.
+Create a `.env` file in the project root:
 
-To use another Piper voice, download its `.onnx` model and matching `.onnx.json` configuration into `voice_models`, then set `PIPER_MODEL` in `.env` to the model path.
+```env
+GEMINI_API_KEY=your-gemini-api-key
+PIPER_MODEL=voice_models/en_US-lessac-medium.onnx
+```
 
-## Deploy to Vercel
+Replace `your-gemini-api-key` with your actual API key.
 
-1. Import this repository into Vercel with the project root set to the repository root.
-2. Add `GEMINI_API_KEY` as a Vercel environment variable for the environments you use. Never commit your `.env` file or put the key in `vercel.json`.
-3. Deploy. The build configuration installs dependencies and downloads the default Piper voice.
+### 4. Start the Application
 
-The Vercel function bundles the Piper voice model, which is about 60 MB. Vercel deployment limits and third-party service terms may apply.
+Run the project's Python entry point to launch Persona AI.
 
-## Third-party services and assets
+## 🎙️ Custom Piper Voices
 
-This project calls Google's Gemini API and loads the Talking Avatar package, Three.js, and web fonts from third-party services. Those services have their own terms, availability, and usage limits. Piper voice models are downloaded separately and are subject to their own licenses; review the model license before redistributing a downloaded voice.
+You can use different Piper voices in Persona AI.
 
-## License
+1. Download your preferred Piper `.onnx` voice model.
+2. Download its matching `.onnx.json` configuration.
+3. Place both files inside the `voice_models/` directory.
+4. Update `PIPER_MODEL` in your `.env` file.
 
-The project code in this repository is released under the MIT License. See [LICENSE](LICENSE). Third-party software, fonts, avatar assets, and voice models retain their respective licenses.
+Example:
+
+```env
+PIPER_MODEL=voice_models/your-voice.onnx
+```
+
+## 🔗 Third-Party Services
+
+Persona AI uses the following technologies and services:
+
+- [Google Gemini](https://ai.google.dev/) — AI-generated responses.
+- [Piper](https://github.com/rhasspy/piper) — Speech synthesis.
+- [Talking Avatar](https://github.com/InterviewFlowAI/talking-avatar) — Browser-based avatar rendering.
+
+Third-party services, software, and assets are subject to their respective licenses, terms, and availability.
+
+## 📄 License
+
+This project's original source code is released under the **MIT License**. See [LICENSE](LICENSE) for details.
+
+Third-party dependencies, avatar assets, fonts, and voice models retain their respective licenses.
+
+---
+
+<p align="center">
+  Made with ❤️ by <a href="https://sawwqib.is-a.dev">Saqib</a>
+</p>
