@@ -21,8 +21,10 @@
 ---
 ## 🎬 Demo
 
-<video src="https://res.cloudinary.com/datfjlguq/video/upload/v1797599411/ucbim9zfdjg8aayi1tzd.mp4" controls width="100%"></video>
-
+<p align="center">
+  <a href="https://res.cloudinary.com/datfjlguq/video/upload/v1797599411/ucbim9zfdjg8aayi1tzd.mp4">
+    <img src="https://res.cloudinary.com/datfjlguq/video/upload/so_2,f_jpg,w_1000/v1797599411/ucbim9zfdjg8aayi1tzd.mp4" width="85%" alt="Persona AI Demo">
+  </a>
 ---
 
 ## ✨ Features
