@@ -19,6 +19,11 @@
 </p>
 
 ---
+## 🎬 Demo
+
+<video src="https://res.cloudinary.com/datfjlguq/video/upload/v1797599411/ucbim9zfdjg8aayi1tzd.mp4" controls width="100%"></video>
+
+---
 
 ## ✨ Features
 
