@@ -1,4 +1,4 @@
-# <p align="center">Persona AI</p>
+# <p align="center">Personify AI</p>
 
 <p align="center">
   <img src="https://res.cloudinary.com/datfjlguq/image/upload/v1797577888/eaxysssuclnb8etwhb3o.png" width="150" alt="Persona AI Logo">
