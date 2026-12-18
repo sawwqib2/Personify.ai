@@ -137,7 +137,3 @@ This project's original source code is released under the **MIT License**. See [
 Third-party dependencies, avatar assets, fonts, and voice models retain their respective licenses.
 
 ---
-
-<p align="center">
-  Made with ❤️ by <a href="https://sawwqib.is-a.dev">Saqib</a>
-</p>
